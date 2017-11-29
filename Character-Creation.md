@@ -7,6 +7,11 @@
      * [Inspired Action](#inspired-action)
      * [Setback](#setback)
 * [Spell Points](#spell-points)
+    * [Cost](#spell-point-cost)
+    * [Full Caster](#spell-points-by-levelfull-caster)
+    * [Half Caster](#spell-points-by-levelhalf-caster)
+    * [Third Caster](#spell-points-by-levelthird-caster)
+    * [Warlock](#spell-points-by-levelwarlock)
 
 
 ## Ability Scores
@@ -60,11 +65,9 @@ After you claim a Setback, you get Inspiration.
 “This guy wants to help us, but I distrust all strangers. I’m going to be rude and accusatory of him. Can I Claim a Setback for that?” And then the DM might have the stranger refuse to help or get offended or start a fight.
 
 ## Spell Points
-I allow spell points to be used inplace of spell slots.
+I allow spell points to be used in-place of spell slots.
 
-### Spell Point tables
-
-#### Spell Point Cost
+### Spell Point Cost
 | Spell Level | Point Cost | Spell Level | Point Cost |
 |:---:|:---:|:---:|:---:|
 |  1st  | 2 |  6th  | 9 |
@@ -73,7 +76,7 @@ I allow spell points to be used inplace of spell slots.
 |  4th  | 6 |  9th  | 13 |
 |  5th  | 7 |
 
-##### Spell Points by Level(Full Caster)
+### Spell Points by Level(Full Caster)
 | Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
 |:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
 | 1st         | 4            | 1st             | 10th        | 64           | 5th             |
@@ -86,7 +89,7 @@ I allow spell points to be used inplace of spell slots.
 | 8th         | 44           | 4th             | 20th        | 133          | 9th             |
 | 9th         | 57           | 5th             |
 
-##### Spell Points by Level(Half Caster)
+### Spell Points by Level(Half Caster)
 | Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
 |:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
 | 2nd         | 4            | 1st             | 11th-12th   | 32           | 3rd             |
@@ -96,7 +99,7 @@ I allow spell points to be used inplace of spell slots.
 | 9th-10th    | 27           | 3rd             | 19th-20th   | 64           | 5th             |
 
 
-##### Spell Points by Level(Third Caster)
+### Spell Points by Level(Third Caster)
 | Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
 |:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
 | 3rd         | 4            | 1st             | 13th-15th   | 27           | 3rd             |
@@ -104,7 +107,7 @@ I allow spell points to be used inplace of spell slots.
 | 7th-9th     | 14           | 2nd             | 19th-20th   | 38           | 4th             |
 | 10th-12th   | 17           | 2nd             |
 
-##### Spell Points by Level(Warlock)
+### Spell Points by Level(Warlock)
 | Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
 |:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
 | 1st         | 2            | 1st             | 7th-8th     | 12           | 4th             |
