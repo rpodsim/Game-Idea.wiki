@@ -8,24 +8,24 @@
      * [Setback](#setback)
 * [Spell Points](#spell-points)
     * [Cost](#spell-point-cost)
-    * [Full Caster](#spell-points-by-levelfull-caster)
-    * [Half Caster](#spell-points-by-levelhalf-caster)
-    * [Third Caster](#spell-points-by-levelthird-caster)
-    * [Warlock](#spell-points-by-levelwarlock)
+    * [Full Caster](#full-caster)
+    * [Half Caster](#half-caster)
+    * [Third Caster](#third-caster)
+    * [Warlock](#warlock)
 
 
 ## Ability Scores
-All characters can use either the standard array(15, 14, 13, 12, 10, 8) or 27 point buy. Ability scores are assigned as you want.
+All characters can use either the standard array(15, 14, 13, 12, 10, 8) or 39 point buy. Ability scores are assigned as you want.
 
 #### Ability Score Point Cost
 | Score | Cost | Score | Cost |
 |:-----:|:----:|:-----:|:----:|
-|  8    | 0    |  13   | 5    |
-|  9    | 1    |  14   | 7    |
-|  10   | 2    |  15   | 9    |
-|  11   | 3    |  16   | 12   |
-|  12   | 4    |
-
+|  6    | 0    |  12   | 6    |
+|  7    | 1    |  13   | 7    |
+|  8    | 2    |  14   | 9    |
+|  9    | 3    |  15   | 11   |
+|  10   | 4    |  16   | 14   |
+|  11   | 5    |
 
 ## Hit Points
 Hit points for 1st level are your hit die maximum. When you gain a level, roll the die to determine your hit points for the level. After the result, you can choose to use the average instead.
@@ -76,7 +76,8 @@ I allow spell points to be used in-place of spell slots.
 |  4th  | 6 |  9th  | 13 |
 |  5th  | 7 |
 
-### Spell Points by Level(Full Caster)
+### Spell Points by Level
+#### Full Caster
 | Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
 |:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
 | 1st         | 4            | 1st             | 10th        | 64           | 5th             |
@@ -89,7 +90,7 @@ I allow spell points to be used in-place of spell slots.
 | 8th         | 44           | 4th             | 20th        | 133          | 9th             |
 | 9th         | 57           | 5th             |
 
-### Spell Points by Level(Half Caster)
+#### Half Caster
 | Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
 |:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
 | 2nd         | 4            | 1st             | 11th-12th   | 32           | 3rd             |
@@ -99,7 +100,7 @@ I allow spell points to be used in-place of spell slots.
 | 9th-10th    | 27           | 3rd             | 19th-20th   | 64           | 5th             |
 
 
-### Spell Points by Level(Third Caster)
+#### Third Caster
 | Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
 |:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
 | 3rd         | 4            | 1st             | 13th-15th   | 27           | 3rd             |
@@ -107,7 +108,7 @@ I allow spell points to be used in-place of spell slots.
 | 7th-9th     | 14           | 2nd             | 19th-20th   | 38           | 4th             |
 | 10th-12th   | 17           | 2nd             |
 
-### Spell Points by Level(Warlock)
+#### Warlock
 | Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
 |:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
 | 1st         | 2            | 1st             | 7th-8th     | 12           | 4th             |
