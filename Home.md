@@ -12,4 +12,4 @@ Welcome to the Game-Idea wiki!
 
 [Creatures](https://github.com/rpodsim/Game-Idea/wiki/Creatures)
 
-[Character Creation](https://github.com/rpodsim/Game-Idea/wiki/CharacterCreation)
+[Character Creation](https://github.com/rpodsim/Game-Idea/wiki/Character-Creation)
