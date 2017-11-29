@@ -47,7 +47,9 @@ Starting when you choose this path at 3rd level, you can go into a frenzy when y
 ### Circle of the Land
 #### Natural Recovery
 
-Starting at 2nd level, you can regain some of your magical energy by sitting in meditation and communing with nature. During a short rest, you choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your druid level (rounded up), and none of the slots can be 6th level or higher. If using spell points, recover spell points equal to your druid level. You can’t use this feature again until you finish a long rest.
+Starting at 2nd level, you can regain some of your magical energy by sitting in meditation and communing with nature. Once per day when you finish a short rest, you can choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your wizard level (rounded up), and none of the slots can be 6th level or higher.
+
+If using spell points, recover spell points equal to your druid level.
 
 ## Rogue
 #### Sneak Attack
@@ -65,6 +67,7 @@ If using spell points, add your sorcery points to your spell point total. You wi
 
 #### Flexible Casting
 If using spell points, this ability is removed.
+
 If using spell slots, all spell slots gained through this feature expire at the end of a long rest.
 
 ## Warlock
@@ -74,4 +77,6 @@ You may use spell points in place of spell slots. If doing so, you regain all ex
 ## Wizard
 #### Arcane Recovery
 
-You have learned to regain some of your magical energy by studying your spellbook. Once per day when you finish a short rest, you can choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your wizard level (rounded up), and none of the slots can be 6th level or higher. If using spell points, recover spell points equal to your wizard level.
+You have learned to regain some of your magical energy by studying your spellbook. Once per day when you finish a short rest, you can choose expended spell slots to recover. The spell slots can have a combined level that is equal to or less than half your wizard level (rounded up), and none of the slots can be 6th level or higher.
+
+If using spell points, recover spell points equal to your wizard level.
