@@ -2,7 +2,7 @@ Welcome to the Game-Idea wiki!
 
 [Cities](https://github.com/rpodsim/Game-Idea/wiki/Cities)
 
-[The Cataclysm](https://github.com/rpodsim/Game-Idea/wiki/Cataclysm)
+[History](https://github.com/rpodsim/Game-Idea/wiki/History)
 
 [Weapons](https://github.com/rpodsim/Game-Idea/wiki/Weapons)
 
