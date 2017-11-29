@@ -11,3 +11,5 @@ Welcome to the Game-Idea wiki!
 [Vehicles](https://github.com/rpodsim/Game-Idea/wiki/Vehicles)
 
 [Creatures](https://github.com/rpodsim/Game-Idea/wiki/Creatures)
+
+[Character Creation](https://github.com/rpodsim/Game-Idea/wiki/CharacterCreation)
