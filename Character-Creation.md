@@ -1,6 +1,6 @@
 # Character Creation
 
-[Ability Scores](#abilty-scores)
+[Ability Scores](#ability-scores)
 
 
 ## Ability Scores
