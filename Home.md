@@ -10,3 +10,6 @@ Welcome to the Game-Idea wiki!
 * [Races](https://github.com/rpodsim/Game-Idea/wiki/Races)
 * [Classes](https://github.com/rpodsim/Game-Idea/wiki/Classes)
 * [Spells](https://github.com/rpodsim/Game-Idea/wiki/Spells)
+* Items
+    * [Weapons](https://github.com/rpodsim/Game-Idea/wiki/Weapons)
+    * [Armor](https://github.com/rpodsim/Game-Idea/wiki/Armor)
