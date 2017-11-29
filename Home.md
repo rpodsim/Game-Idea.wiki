@@ -9,3 +9,4 @@ Welcome to the Game-Idea wiki!
 * [Character Creation](https://github.com/rpodsim/Game-Idea/wiki/Character-Creation)
 * [Races](https://github.com/rpodsim/Game-Idea/wiki/Races)
 * [Classes](https://github.com/rpodsim/Game-Idea/wiki/Classes)
+* [Spells](https://github.com/rpodsim/Game-Idea/wiki/Spells)
