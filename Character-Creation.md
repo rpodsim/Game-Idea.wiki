@@ -1,6 +1,9 @@
 # Character Creation
-
-[Ability Scores](#ability-scores)
+## Table of Contents
+* [Ability Scores](#ability-scores)
+* [Hit Points](#hit-points)
+* [Inspiration](#inspiration)
+     * [Inspired Action](#inspired-action)
 
 
 ## Ability Scores
