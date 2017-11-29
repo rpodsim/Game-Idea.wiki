@@ -12,7 +12,7 @@
 * Military City 3
 
 
-## Unknown to the rest, the following cities are also active
+## The following Cities are disconnected from the rest.
 * Pirate City 1
 * Pirate City 2
 * Rebel City 1
