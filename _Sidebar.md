@@ -1,0 +1,12 @@
+# Spell Descriptions
+* [B](#b)
+    * [Booming Blade](#booming-blade)
+* [C](#c)
+    * [Conjure Elemental](#conjure-elemental)
+    * [Conjure Minor Elemental](#conjure-minor-elemental)
+* [G](#g)
+    * [Green-Flame Blade](#green-flame-blade)
+* [H](#h)
+    * [Hunter's Mark](#hunters-mark)
+* [M](#m)
+    * [Magic Missile](#magic-missile)
