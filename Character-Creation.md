@@ -78,13 +78,13 @@ I allow spell points to be used inplace of spell slots.
 |:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
 | 1st         | 4            | 1st             | 10th        | 64           | 5th             |
 | 2nd         | 6            | 1st             | 11th-12th   | 73           | 6th             |
-| 3rd         | 14           | 2nd             | 11th-12th   | 73           | 6th             |
-| 4th         | 17           | 2nd             | 13th-14th   | 83           | 7th             |
-| 5th         | 27           | 3rd             | 15th-16th   | 94           | 8th             |
-| 6th         | 32           | 3rd             | 17th        | 107          | 9th             |
-| 7th         | 38           | 4th             | 18th        | 114          | 9th             |
-| 8th         | 44           | 4th             | 19th        | 123          | 9th             |
-| 9th         | 57           | 5th             | 20th        | 133          | 9th             |
+| 3rd         | 14           | 2nd             | 13th-14th   | 83           | 7th             |
+| 4th         | 17           | 2nd             | 15th-16th   | 94           | 8th             |
+| 5th         | 27           | 3rd             | 17th        | 107          | 9th             |
+| 6th         | 32           | 3rd             | 18th        | 114          | 9th             |
+| 7th         | 38           | 4th             | 19th        | 123          | 9th             |
+| 8th         | 44           | 4th             | 20th        | 133          | 9th             |
+| 9th         | 57           | 5th             |
 
 ##### Spell Points by Level(Half Caster)
 | Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
