@@ -2,8 +2,11 @@
 ## Table of Contents
 * [Ability Scores](#ability-scores)
 * [Hit Points](#hit-points)
+* [Experience](#experience-points-and-character-level)
 * [Inspiration](#inspiration)
      * [Inspired Action](#inspired-action)
+     * [Setback](#setback)
+* [Spell Points](#spell-points)
 
 
 ## Ability Scores
@@ -22,7 +25,7 @@ All characters can use either the standard array(15, 14, 13, 12, 10, 8) or 27 po
 ## Hit Points
 Hit points for 1st level are your hit die maximum. When you gain a level, roll the die to determine your hit points for the level. After the result, you can choose to use the average instead.
 
-## Experiance Points and Character Level
+## Experience Points and Character Level
 I use the Milestone system. All player characters in the party will be the same level.
 
 ## Inspiration
@@ -59,83 +62,52 @@ After you claim a Setback, you get Inspiration.
 ## Spell Points
 I allow spell points to be used inplace of spell slots.
 
-#### Spell Point tables
+### Spell Point tables
 
-##### Spell Point Cost
-<div style='column-count:2'>
-| Spell Level | Point Cost |
-|:---:|:---:|
-|  1st  | 2 |
-|  2nd  | 3 |
-|  3rd  | 5 |
-|  4th  | 6 |
+#### Spell Point Cost
+| Spell Level | Point Cost | Spell Level | Point Cost |
+|:---:|:---:|:---:|:---:|
+|  1st  | 2 |  6th  | 9 |
+|  2nd  | 3 |  7th  | 10 |
+|  3rd  | 5 |  8th  | 11 |
+|  4th  | 6 |  9th  | 13 |
 |  5th  | 7 |
 
-```
-```
-
-| Spell Level | Point Cost |
-|:---:|:---:|
-|  6th  | 9 |
-|  7th  | 10 |
-|  8th  | 11 |
-|  9th  | 13 |
-</div>
-
 ##### Spell Points by Level(Full Caster)
-| Class Level | Spell Points | Max Spell Level |
-|:----:|:----:|:----:|
-| 1st | 4 | 1st |
-| 2nd | 6 | 1st |
-| 3rd | 14 | 2nd |
-| 4th | 17 | 2nd |
-| 5th | 27 | 3rd |
-| 6th | 32 | 3rd |
-| 7th | 38 | 4th |
-| 8th | 44 | 4th |
-| 9th | 57 | 5th |
-| 10th | 64 | 5th |
-| 11th-12th | 73 | 6th |
-| 13th-14th | 83 | 7th |
-| 15th-16th | 94 | 8th |
-| 17th | 107 | 9th |
-| 18th | 114 | 9th |
-| 19th | 123 | 9th |
-| 20th | 133 | 9th |
+| Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
+|:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
+| 1st         | 4            | 1st             | 10th        | 64           | 5th             |
+| 2nd         | 6            | 1st             | 11th-12th   | 73           | 6th             |
+| 3rd         | 14           | 2nd             | 11th-12th   | 73           | 6th             |
+| 4th         | 17           | 2nd             | 13th-14th   | 83           | 7th             |
+| 5th         | 27           | 3rd             | 15th-16th   | 94           | 8th             |
+| 6th         | 32           | 3rd             | 17th        | 107          | 9th             |
+| 7th         | 38           | 4th             | 18th        | 114          | 9th             |
+| 8th         | 44           | 4th             | 19th        | 123          | 9th             |
+| 9th         | 57           | 5th             | 20th        | 133          | 9th             |
 
 ##### Spell Points by Level(Half Caster)
-| Class Level | Spell Points | Max Spell Level |
-|:----:|:----:|:----:|
-| 2nd | 4 | 1st |
-| 3rd-4th | 6 | 1st |
-| 5th-6th | 14 | 2nd |
-| 7th-8th | 17 | 2nd |
-| 9th-10th | 27 | 3rd 
-| 11th-12th | 32 | 3rd |
-| 13th-14th | 38 | 4th |
-| 15th-16th | 44 | 4th |
-| 17th-18th | 57 | 5th |
-| 19th-20th | 64 | 5th |
+| Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
+|:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
+| 2nd         | 4            | 1st             | 11th-12th   | 32           | 3rd             |
+| 3rd-4th     | 6            | 1st             | 13th-14th   | 38           | 4th             |
+| 5th-6th     | 14           | 2nd             | 15th-16th   | 44           | 4th             |
+| 7th-8th     | 17           | 2nd             | 17th-18th   | 57           | 5th             |
+| 9th-10th    | 27           | 3rd             | 19th-20th   | 64           | 5th             |
+
 
 ##### Spell Points by Level(Third Caster)
-| Class Level | Spell Points | Max Spell Level |
-|:----:|:----:|:----:|
-| 3rd | 4 | 1st |
-| 4th-6th | 6 | 1st |
-| 7th-9th | 14 | 2nd |
-| 10th-12th | 17 | 2nd |
-| 13th-15th | 27 | 3rd |
-| 16th-18th | 32 | 3rd |
-| 19th-20th | 38 | 4th |
+| Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
+|:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
+| 3rd         | 4            | 1st             | 13th-15th   | 27           | 3rd             |
+| 4th-6th     | 6            | 1st             | 16th-18th   | 32           | 3rd             |
+| 7th-9th     | 14           | 2nd             | 19th-20th   | 38           | 4th             |
+| 10th-12th   | 17           | 2nd             |
 
 ##### Spell Points by Level(Warlock)
-| Class Level | Spell Points | Max Spell Level |
-|:----:|:----:|:----:|
-| 1st | 2 | 1st |
-| 2nd | 4 | 1st |
-| 3rd-4th | 6 | 2nd |
-| 5th-6th | 10 | 3rd |
-| 7th-8th | 12 | 4th |
-| 9th-10th | 14 | 5th |
-| 11th-16th | 21 | 5th |
-| 17th-20th | 28 | 5th |
+| Class Level | Spell Points | Max Spell Level | Class Level | Spell Points | Max Spell Level |
+|:-----------:|:------------:|:---------------:|:-----------:|:------------:|:---------------:|
+| 1st         | 2            | 1st             | 7th-8th     | 12           | 4th             |
+| 2nd         | 4            | 1st             | 9th-10th    | 14           | 5th             |
+| 3rd-4th     | 6            | 2nd             | 11th-16th   | 21           | 5th             |
+| 5th-6th     | 10           | 3rd             | 17th-20th   | 28           | 5th             |
