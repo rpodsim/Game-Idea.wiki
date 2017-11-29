@@ -1,6 +1,8 @@
 # Character Creation
 
-[Ability Scores](#Abilty)
+[Ability Scores](#abilty-scores)
+
+
 ## Ability Scores
 All characters can use either the standard array(15, 14, 13, 12, 10, 8) or 27 point buy. Ability scores are assigned as you want.
 
